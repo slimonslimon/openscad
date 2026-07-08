@@ -4,6 +4,15 @@
 
 [![Visit our IRC channel](https://kiwiirc.com/buttons/irc.libera.chat/openscad.png)](https://kiwiirc.com/client/irc.libera.chat/#openscad)
 
+# Modifications
+All modifications was made by antrhopic claude, i didnt read then code, so it will eat your cat, probably.
+
+### Cameras
+You can place *camera()* module into your model, and there is panel which render image from that camera, with paramters, that you set.
+
+### Technical drawings
+You can place *dimref()* module into your model a than you can create dimension kvotas in technical drawing panel. You can also place *section()* into your model to cut your model and finaly you can create detail in technical drawing panel. Result can be exported into SVG and hopefully in DWG (not tested).
+
 # What is OpenSCAD?
 <p><a href="https://opencollective.com/openscad/donate"><img align="right" src="https://opencollective.com/openscad/donate/button@2x.png?color=white" width="200"/></a>
 
